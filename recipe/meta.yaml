@@ -3,7 +3,7 @@
 
 package:
   name: r-qvcalc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 90403cada56e82a6bbd067f397fab20c721850b50874345a6322619165dafb59
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
